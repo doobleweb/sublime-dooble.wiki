@@ -27,16 +27,16 @@ The language definition of sublime text is based on TextMate editor:
 
 ### TmLanguage – 
 This file is an XML that define the language syntax and rules of language, in our case you can find three files with the 'tmLanguage' extension in the package:
-* HTML.tmLanguage.
-* JavaScript.tmLanguage.
-* HTMLpp.tmLanguage.
+* <code>HTML.tmLanguage</code>.
+* <code>JavaScript.tmLanguage</code>.
+* <code>HTMLpp.tmLanguage</code>.
 
 
 The file is a dictionary of keys and arrays settings that begins with the types that the language include. 
 For example, HTML++ Define three types: html\htm, hpp and config.
 
 
-Then you can define rules like language comments, in HTML++ comment start with "- - [" and ends with "] - - ".
+Then you can define rules like language comments, in HTML++ comment start with <code>--[</code> and ends with <code>]--</code>.
 You can also define conditions, tags, attribute-name and quotes and so on.
 
 Related link for Syntax definition:
@@ -68,11 +68,11 @@ For word separators you need to include the characters that you want.
 ### Comments.tmPreferences – 
 This file define the comments of our language.
 
-The "TM_COMMENT_START" define the start of comment which is '- - [' and the "TM_COMMENT_END" define '] - -'.
+The <code>TM_COMMENT_START</code> define the start of comment which is <code>--[</code> and the <code>TM_COMMENT_END</code> define <code>]--</code>.
 
 To execute the comments, there is two shortcuts:
-* Ctrl+/ - mark the whole row in comment block.
-* Ctrl+shift+/ - open comment block in the cursor location.
+* <code>Ctrl+/</code> - mark the whole row in comment block.
+* <code>Ctrl+shift+/</code> - open comment block in the cursor location.
 
 
 ###Sublime - completions – 
@@ -82,11 +82,11 @@ After that you defined array of completions which contain trigger and content.
 
 Each trigger can start with sign with word that will be a shortcut and ends with full name, in HTML++ the completions starts with '@' sign.
 
-Each content defined with ${number: parameter}. When you have more than one parameter you can press TAB and the cursor focus will pass to the next parameter.
+Each content defined with ${number: parameter}. When you have more than one parameter you can press <code>TAB</code> and the cursor focus will pass to the next parameter.
 
 Example: here we have sublime completions to Javascript files.
 
-The scopes where we want to see the auto-complete list include '.js' files.
+The scopes where we want to see the auto-complete list include <code>.js</code> files.
 
 Let's assume that we want to add auto-complete to function in Javascript that get input of two parameters and print the sum of them to the screen.
 
@@ -97,7 +97,7 @@ It should look like this screenshot:
 ![completions](http://htmlpp.yifat.net/content/Images/Sublime/completions.png)
 
 
-To execute the auto-complete open some Javascript file and write the word 'fun' and press ctrl+space.
+To execute the auto-complete open some Javascript file and write the word 'fun' and press <code>ctrl+space</code>.
 
 Then you should get opened list of auto-completes:
 
@@ -117,7 +117,7 @@ If we press on Tab it will pass to the next parameter.
 
 
 ## Plugins 
-all files that contains plugins have the extension '.py'.
+all files that contains plugins have the extension <code>.py</code>.
 
 The plugins obviously written in Python language and based on the API of sublime.
 
@@ -127,11 +127,11 @@ You should get new window:
 
 ![new plugin](http://htmlpp.yifat.net/content/Images/Sublime/new plugin.png)
 
-To run the plugin press on ctrl+`, it will open the console of sublime:
+To run the plugin press on <code>ctrl+`</code>, it will open the console of sublime:
 
 ![new plugin - run](http://htmlpp.yifat.net/content/Images/Sublime/new plugin - run.png)
 
-Then insert the command view.run_command("example") end press enter, it will execute the plugin.
+Then insert the command <code>view.run_command("example")</code> end press enter, it will execute the plugin.
 The parenthesis get as parameter name of plugin.
 
 
@@ -141,25 +141,25 @@ Conventions –
 	
 * Every plugin must include the 'command' word in addition of plugin name.
 	
-* Every plugin need to inherit from one of sublime_plugin (EventListener, 	ApplicationCommand, WindowCommand, TextCommand).
+* Every plugin need to inherit from one of sublime_plugin (EventListener, ApplicationCommand, WindowCommand, TextCommand).
 
 Each plugin defined by class:
 
 ![class](http://htmlpp.yifat.net/content/Images/Sublime/class.png)
 
-The 'run' method run the plugin.
-The 'is_visible' method return true\false (Example: if you want in some case that the plugin won't show up in the context menu, set the method to return false).
+The <code>run()</code> method run the plugin.
+The <code>is_visible()</code> method return true\false (Example: if you want in some case that the plugin won't show up in the context menu, set the method to return false).
 
-The 'is_enabled' method also return true\false (Example: if you want in some case that the plugin won't execute no matter what, set the method to return false).
+The <code>is_enabled()</code> method also return true\false (Example: if you want in some case that the plugin won't execute no matter what, set the method to return false).
 
 In our package we have two files which contain plugins:
 
-* **ModuleAutoComplete.py** – responsible to open list of auto complete in HTML++ modules.
-* **MenuExtentions.py** – helper plugins to files and shortcuts.
+* **<code>ModuleAutoComplete.py</code>** – responsible to open list of auto complete in HTML++ modules.
+* **<code>MenuExtentions.py</code>** – helper plugins to files and shortcuts.
 * Every file contain class DoobleIO (Utility).
 
 
-In real world to run plugins you don't need to write this command (view.run_command("example")).
+In real world to run plugins you don't need to write this command <code>view.run_command("example")</code>.
 There is few ways to run plugin
 * Key map shortcuts.
 * Context menu.
@@ -172,11 +172,11 @@ In our package we have:
 
 
 Each file is a JSON that defines the plugin with his name and arguments if there is. 
-The name of plugin written in 'command' variable, if the name of your plugin in the class is 'MyPluginCommand', in the 'command' he need to be separated with underscore between words and the whole name must be in small letters. So the name look like: 'my_plugin'.
+The name of plugin written in 'command' variable, if the name of your plugin in the class is 'MyPluginCommand', in the 'command' he need to be separated with underscore between words and the whole name must be in small letters. So the name look like: <code>my_plugin</code>.
 
-To add keyboard shortcuts enter to Default (Windows).sublime-keymap, but before you give shortcut check if he available with sublime.log_input(Ture) command in the console (ctrl+`).
+To add keyboard shortcuts enter to Default (Windows).sublime-keymap, but before you give shortcut check if he available with <code>sublime.log_input(Ture)</code> command in the console <code>ctrl+`</code>.
 
-To pass arguments you need to add 'args' variable.
+To pass arguments you need to add <code>args</code> variable.
 
 
 **NOTE:** when you add to the 'args' the words files\paths, you should know that they reserved words.
