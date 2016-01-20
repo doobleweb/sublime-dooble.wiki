@@ -40,7 +40,7 @@ This functions won't works.
 
             <br><br>
 
-            NOTE: This fuction won't work if one of this scenarios happen:
+            <b>NOTE:</b> This fuction won't work if one of this scenarios happen:
             <ul>
                 <li>Open item to folder</li>
                 <li>Open item to item file</li>
@@ -57,7 +57,7 @@ This functions won't works.
                 <li>Goes to item file from some file from some file and open him in new window</li>
             </ul>
             <br>
-            NOTE: <br>
+            <b>NOTE:</b> <br>
             This function won't work if one of this scenarios happen: <br>
 
             <ul>
@@ -73,7 +73,7 @@ This functions won't works.
                     <li>Goes to master from config file</li>
                 </ul>
                 <br>
-                NOTE: <br>
+               <b>NOTE:</b> <br>
                 This function won't work if one of this scenarios happen:
                 <ul>
                     <li>It's '$.config' file</li>
@@ -96,7 +96,7 @@ This functions won't works.
                 The result will be: <br>
                 "SiteName\Config\Folder\edit.config" <br><br>
 
-                NOTE: <br>
+                <b>NOTE:</b> <br>
                 This function won't work if one of this scenarios happen: <br>
 
                 <ul>
@@ -115,7 +115,7 @@ This functions won't works.
                     <li>Goes to config file.</li>
                 </ul>
                 <br>
-                NOTE:<br>
+               <b>NOTE:</b><br>
                 This function won't work if one of this scenarios happen: <br>
                 <ul>
                     <li>I'ts config file.</li>
@@ -139,7 +139,7 @@ This functions won't works.
                 Will give this result: <br>
                 "SiteName\Content\Modules\Folder\item.disabled.html" <br><br>
 
-                NOTE: <br>
+                <b>NOTE:</b> <br>
                 This function won't work if one of this scenarios happen: <br>
                 <ul>
                     <li>I'ts duplicate file.</li>
