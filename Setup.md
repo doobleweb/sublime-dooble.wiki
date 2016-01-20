@@ -15,4 +15,6 @@ There, you should search "Add Repository" and then paste this link: "https://git
 
 
 After that, open the Command Palette again and type "Install Package". Next you should search for this package (named "sublime-dooble") and press enter. You should now restart your sublime, and enjoy.
-NOTE: After the package is install you can always check for upgrades by typing "upgrade package" on the Command Palette
+
+
+**NOTE:** After the package is install you can always check for upgrades by typing "upgrade package" on the Command Palette
