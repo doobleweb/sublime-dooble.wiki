@@ -166,7 +166,7 @@ This functions won't works.
                 <br>
                 Examples: <br>
                 <ul>
-                    <li>For the first input from above, the output will be "SiteName\Content\Modules\tem[late.html".</li>
+                    <li>For the first input from above, the output will be "SiteName\Content\Modules\template.html".</li>
                     <li>"SiteName\Content\js\somefile.min.js"</li>
                 </ul>
             </td>
@@ -175,5 +175,4 @@ This functions won't works.
 
     </tr>
 </table>
-
 
