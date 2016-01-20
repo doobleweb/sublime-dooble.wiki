@@ -1,7 +1,7 @@
 # Developers
 
 
-Sublime-Dooble package include files that defines the language Html++ & Plugins.
+Sublime-Dooble package include files that defines the language HTML++ & Plugins.
 
 
 For creating plugins in sublime text editor you can use this tutorial:
@@ -33,10 +33,10 @@ This file is an XML that define the language syntax and rules of language, in ou
 
 
 The file is a dictionary of keys and arrays settings that begins with the types that the language include. 
-For example, Html++ Define three types: html\htm, hpp and config.
+For example, HTML++ Define three types: html\htm, hpp and config.
 
 
-Then you can define rules like language comments, in Html++ comment start with "- - [" and ends with "] - - ".
+Then you can define rules like language comments, in HTML++ comment start with "- - [" and ends with "] - - ".
 You can also define conditions, tags, attribute-name and quotes and so on.
 
 Related link for Syntax definition:
@@ -49,7 +49,7 @@ ibility/syntaxdefs.html](syntax).
 ### HTMLpp.sublime-settings – 
 This file contain settings like: extensions, auto complete triggers and word separators.
 
-In our file you can find the file extensions that Html++ contains. It's defined with array 'extensions'.
+In our file you can find the file extensions that HTML++ contains. It's defined with array 'extensions'.
 
 For auto-complete triggers you need to define a character (defined with 'characters' word), so when you press on him you get a list of auto completes from specific scope. 
 This scope defined with the 'selector' word.
@@ -80,7 +80,7 @@ This file define the snippets and begins at the scope that the auto completes sh
 
 After that you defined array of completions which contain trigger and content.
 
-Each trigger can start with sign with word that will be a shortcut and ends with full name, in Html++ the completions starts with '@' sign.
+Each trigger can start with sign with word that will be a shortcut and ends with full name, in HTML++ the completions starts with '@' sign.
 
 Each content defined with ${number: parameter}. When you have more than one parameter you can press TAB and the cursor focus will pass to the next parameter.
 
@@ -154,7 +154,7 @@ The 'is_enabled' method also return true\false (Example: if you want in some cas
 
 In our package we have two files which contain plugins:
 
-* **ModuleAutoComplete.py** – responsible to open list of auto complete in Html++ modules.
+* **ModuleAutoComplete.py** – responsible to open list of auto complete in HTML++ modules.
 * **MenuExtentions.py** – helper plugins to files and shortcuts.
 * Every file contain class DoobleIO (Utility).
 
