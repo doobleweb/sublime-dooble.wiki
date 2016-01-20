@@ -149,7 +149,9 @@ Each plugin defined by class:
 
 The 'run' method run the plugin.
 The 'is_visible' method return true\false (Example: if you want in some case that the plugin won't show up in the context menu, set the method to return false).
+
 The 'is_enabled' method also return true\false (Example: if you want in some case that the plugin won't execute no matter what, set the method to return false).
+
 In our package we have two files which contain plugins:
 
 * **ModuleAutoComplete.py** – responsible to open list of auto complete in Html++ modules.
@@ -177,7 +179,7 @@ To add keyboard shortcuts enter to Default (Windows).sublime-keymap, but before 
 To pass arguments you need to add 'args' variable.
 
 
-NOTE: when you add to the 'args' the words files\paths, you should know that they reserved words.
+**NOTE:** when you add to the 'args' the words files\paths, you should know that they reserved words.
 Files – contain path of files and only files.
 Paths – contain both files and folder paths.
 
