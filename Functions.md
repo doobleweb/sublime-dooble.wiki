@@ -18,43 +18,43 @@ This functions won't works.
 
             Examples: <br>
                         
-            Add item to master file in Path: "SiteName\Content\Modules\Folder\Master.html"
+            Add item to master file in Path: "SiteName\Content\Modules\Folder\Master.html".
             
             <br><br>
 
             Will give this result: <br>
                         
-            "SiteName\Content\Modules\Folder\Item.html"
+            "SiteName\Content\Modules\Folder\Item.html".
             
             <br><br>          
        
             Add item to other files: <br>
                         
-            "SiteName\Content\Modules\Folder\edit.html"
+            "SiteName\Content\Modules\Folder\edit.html".
 
             <br><br>
                         
             Will give this result: <br>
                         
-            "SiteName\Content\Modules\Folder\edit.item.html"
+            "SiteName\Content\Modules\Folder\edit.item.html".
 
             <br><br>
 
             <b>NOTE:</b> This fuction won't work if one of this scenarios happen:
             <ul>
-                <li>Open item to folder</li>
-                <li>Open item to item file</li>
-                <li>Open item to existing item file</li>
-                <li>Open item to config file</li>
+                <li>Open item to folder.</li>
+                <li>Open item to item file.</li>
+                <li>Open item to existing item file.</li>
+                <li>Open item to config file.</li>
             </ul>
         </td>
-        <td>Context menu or sidebar</td>
+        <td>Context menu or sidebar.</td>
     </tr>
     <tr>
         <td>Go to Item</td>
         <td>
             <ul>
-                <li>Goes to item file from some file from some file and open him in new window</li>
+                <li>Goes to item file from some file from some file and open him in new window.</li>
             </ul>
             <br>
             <b>NOTE:</b> <br>
@@ -64,44 +64,44 @@ This functions won't works.
                 <li>It's item file.</li>
             </ul>
         </td>
-        <td>Context menu, side bar, Ctrl+keypad7</td>
+        <td>Context menu, side bar, Ctrl+keypad7.</td>
         <tr>
             <td>Go To Master</td>
             <td>
                 <ul>
-                    <li>Goes to master file from item file</li>
-                    <li>Goes to master from config file</li>
+                    <li>Goes to master file from item file.</li>
+                    <li>Goes to master from config file.</li>
                 </ul>
                 <br>
                <b>NOTE:</b> <br>
                 This function won't work if one of this scenarios happen:
                 <ul>
-                    <li>It's '$.config' file</li>
+                    <li>It's '$.config' file.</li>
                 </ul>
             </td>
-            <td>Context menu, sidebar, Ctrl+keypad8</td>
+            <td>Context menu, sidebar, Ctrl+keypad8.</td>
         </tr>
 
         <tr>
             <td>Add Config</td>
             <td>
                 <ul>
-                    <li>When on folder this function open file '$.config' in root folder</li>
+                    <li>When on folder this function open file '$.config' in root folder.</li>
                     <li>When on file, open new file with the same folder name in config folder that locate in the site folder.</li>
                 </ul>
                 <br>
                 Examples: <br>
                 If we have this file: <br>
-                "SiteName\Content\Modules\Folder\edit.html" <br><br>
+                "SiteName\Content\Modules\Folder\edit.html". <br><br>
                 The result will be: <br>
-                "SiteName\Config\Folder\edit.config" <br><br>
+                "SiteName\Config\Folder\edit.config". <br><br>
 
                 <b>NOTE:</b> <br>
                 This function won't work if one of this scenarios happen: <br>
 
                 <ul>
-                    <li>It's item file</li>
-                    <li>I'ts config file</li>
+                    <li>It's item file.</li>
+                    <li>I'ts config file.</li>
                     <li>If there is existing '$.config'.</li>
                 </ul>
             </td>
@@ -122,7 +122,7 @@ This functions won't works.
                     <li>I'ts item file.</li>
                 </ul>
             </td>
-            <td>Context menu, sidebar, Ctrl+keypad9</td>
+            <td>Context menu, sidebar, Ctrl+keypad9.</td>
         </tr>
 
         <tr>
@@ -134,10 +134,10 @@ This functions won't works.
                 <br>
                 Examples: <br>
                 Add duplicate to master file in path: <br>
-                "SiteName\Content\Modules\Folder\Master.html"
+                "SiteName\Content\Modules\Folder\Master.html".
                 <br><br>
                 Will give this result: <br>
-                "SiteName\Content\Modules\Folder\item.disabled.html" <br><br>
+                "SiteName\Content\Modules\Folder\item.disabled.html". <br><br>
 
                 <b>NOTE:</b> <br>
                 This function won't work if one of this scenarios happen: <br>
@@ -150,7 +150,7 @@ This functions won't works.
                 
                 (Strudel was the old pattern to write duplicate file instead '.disabled').
             </td>
-            <td>Context menu, sidebar, Ctrl+keypad6</td>
+            <td>Context menu, sidebar, Ctrl+keypad6.</td>
         </tr>
 
         <tr>
@@ -158,19 +158,19 @@ This functions won't works.
             <td>
                 Open list of files that have the 'folder\module' from one of this inputs: <br>
                 <ul>
-                    <li>[[Module\template]].</li>
-                    <li>[[$script src="/content/js/somefile.min.js"]].</li>
-                    <li>[[template module='pageimages' file='sitemap']].</li>
-                    <li>[[ui type='text' field='name' class='editor_field_input_small']].</li>
+                    <li><code>[[Module\template]]</code>.</li>
+                    <li><code>[[$script src="/content/js/somefile.min.js"]]</code>.</li>
+                    <li><code>[[template module='pageimages' file='sitemap']]</code>.</li>
+                    <li><code>[[ui type='text' field='name' class='editor_field_input_small']]</code>.</li>
                 </ul>
                 <br>
                 Examples: <br>
                 <ul>
                     <li>For the first input from above, the output will be "SiteName\Content\Modules\template.html".</li>
-                    <li>"SiteName\Content\js\somefile.min.js"</li>
+                    <li>"SiteName\Content\js\somefile.min.js".</li>
                 </ul>
             </td>
-            <td>Context menu, Ctrl+keypad4</td>
+            <td>Context menu, Ctrl+keypad4.</td>
         </tr>
 
     </tr>
